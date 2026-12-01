@@ -5,10 +5,10 @@ go 1.27
 toolchain go1.27.4
 
 require (
-	github.com/roadrunner-server/config/v6 v6.0.0
-	github.com/roadrunner-server/endure/v2 v2.7.0
-	github.com/roadrunner-server/http/v6 v6.1.0
-	github.com/roadrunner-server/logger/v6 v6.0.0
+	github.com/roadrunner-server/config/v6 v6.0.1
+	github.com/roadrunner-server/endure/v2 v2.7.2
+	github.com/roadrunner-server/http/v6 v6.1.1
+	github.com/roadrunner-server/logger/v6 v6.0.1
 	github.com/roadrunner-server/rate-limiter/v6 v6.0.0
 	github.com/roadrunner-server/server/v6 v6.0.0
 	github.com/stretchr/testify v1.12.1
@@ -81,7 +81,7 @@ require (
 	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
 	golang.org/x/time v0.16.0 // indirect
-	google.golang.org/genproto v0.0.0-20261123191846-1e707ab9fbc2 // indirect
+	google.golang.org/genproto v0.0.0-20261130183617-828f6ef09496 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 )
 
